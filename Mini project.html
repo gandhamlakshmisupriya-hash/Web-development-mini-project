@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #4b2e83;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 17px;
+        }
+
+        .search {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .search input {
+            padding: 10px;
+            width: 250px;
+        }
+
+        .search button {
+            padding: 10px 20px;
+            background-color: #4b2e83;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4b2e83;
+        }
+
+        .books {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .book {
+            background-color: white;
+            width: 200px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #aaa;
+        }
+
+        .book img {
+            width: 150px;
+            height: 180px;
+        }
+
+        .book h3 {
+            color: #333;
+        }
+
+        .book p {
+            color: #555;
+        }
+
+        .book button {
+            background-color: #4b2e83;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ONLINE BOOK STORE</h1>
+        <p>Discover Your Favourite Books</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Books</a>
+        <a href="#">Categories</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="search">
+        <input type="text" placeholder="Search for books...">
+        <button>Search</button>
+    </div>
+
+    <h2>Available Books</h2>
+
+    <div class="books">
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/10521270-L.jpg" alt="Harry Potter Book">
+            <h3>Harry Potter</h3>
+            <p>Price: ₹350</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/12547191-L.jpg" alt="Wings of Fire Book">
+            <h3>Wings of Fire</h3>
+            <p>Price: ₹250</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/8231856-L.jpg" alt="The Alchemist Book">
+            <h3>The Alchemist</h3>
+            <p>Price: ₹300</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/11153242-L.jpg" alt="Rich Dad Poor Dad Book">
+            <h3>Rich Dad Poor Dad</h3>
+            <p>Price: ₹400</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Online Book Store | All Rights Reserved</p>
+        <p>Contact: bookstore@gmail.com</p>
+    </footer>
+
+</body>
+</html>
